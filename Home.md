@@ -11,3 +11,4 @@ Right-click on rose when she absorbs a soul, holding an empty soul stone in her 
 By clicking on the block with a charged soul stone, you release the essence and the stone will discharge
 <br>
 <img src="https://i.postimg.cc/J0hSXpFc/image.png" alt="Задана ширина и высота" width="400" height="200">
+# What is Rose of Murderer?

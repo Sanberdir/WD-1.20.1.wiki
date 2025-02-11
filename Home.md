@@ -19,3 +19,5 @@ If someone died alive in it, it will shine and consume his soul.
 Do you have the Soul Stone with you? Grab your soul with it before the rose eats it! 
 <br>
 Everyone who steps on it will start taking damage.
+<br>
+[![rosemurder-act.png](https://i.postimg.cc/yN1qB6Tb/rosemurder-act.png)](https://postimg.cc/21K97DMQ)

@@ -12,3 +12,5 @@ By clicking on the block with a charged soul stone, you release the essence and 
 <br>
 <img src="https://i.postimg.cc/J0hSXpFc/image.png" alt="Задана ширина и высота" width="400" height="200">
 # What is Rose of Murderer?
+The Rose Murderer is not the wither rose, but something reasonable. 
+[![rosemurder.png](https://i.postimg.cc/FKmWcPdd/rosemurder.png)](https://postimg.cc/68jfxfht)

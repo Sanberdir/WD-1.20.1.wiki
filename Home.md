@@ -3,3 +3,4 @@
 # What is Soul Stone?
 The Soul Stone is a special stone that allows you to absorb the soul of the rose of murders.
 Right-click on rose when she absorbs a soul, holding an empty soul stone in her hand, and the soul stone will intercept the soul being absorbed.
+![soul_stone](https://disk.yandex.ru/d/dUA7Wc3WXp7Yhg)

@@ -28,3 +28,8 @@ By clicking on the block with a charged soul stone, you release the essence and 
 A rose of ghostly tears. A mysterious plant that gives strength to travelers, trying to protect them by shielding them with magic.
 <br>
 [![ghastrose.png](https://i.postimg.cc/bN1NwJQy/ghastrose.png)](https://postimg.cc/kBXdj71z)
+<br>
+<img src="https://i.postimg.cc/59Cfs0KB/ghastroseright-click.png" alt="Задана ширина и высота" width="400" height="200">
+<br>
+<img src="https://i.postimg.cc/wj6Hxkq2/ghasttears.png" alt="Задана ширина и высота" width="400" height="200">
+<br>

@@ -1,4 +1,4 @@
-### **Welcome to the WD-1.20.1 wiki!**
+### **Welcome to the WD-1.20.1 wiki! FAQ**
 [![wd-1.png](https://i.postimg.cc/BQrwZZJC/wd-1.png)](https://postimg.cc/56mmnVYH)
 <br>
 # What is Rose of Murderer?

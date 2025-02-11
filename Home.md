@@ -31,7 +31,7 @@ A rose of ghostly tears. A mysterious plant that gives strength to travelers, tr
 <br>
 Right-click on the rose.
 <br>
-<img src="https://i.postimg.cc/59Cfs0KB/ghastroseright-click.png" alt="Задана ширина и высота" width="400">
+[![ghastroseright-click.png](https://i.postimg.cc/59Cfs0KB/ghastroseright-click.png)](https://postimg.cc/RqvrFMBh)
 <br>
 Gast's tears will fall out immediately.
 <br>
